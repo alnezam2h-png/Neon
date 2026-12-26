@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEON | نيون</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23142B4A%22/%3E%3Cpath%20d%3D%22M15%2049V17l30%2030V27%22%20fill%3D%22none%22%20stroke%3D%22%2338A9DB%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2214%22%20r%3D%226%22%20fill%3D%22%2327C6B7%22/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7FA;--card:#fff;--ink:#142B4A;--mut:#52627a;--line:#dbe3ec;--main:#142B4A;--on:#fff;--ok:#177a50;--no:#b3362d;--shadow:0 4px 16px #142b4a12;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1a2e;--card:#142B4A;--ink:#eef4fb;--mut:#a9bbd3;--line:#2a456b;--main:#38A9DB;--on:#08182c;--ok:#5fd6a0;--no:#ff8f85;--shadow:none;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1a2e;--card:#142B4A;--ink:#eef4fb;--mut:#a9bbd3;--line:#2a456b;--main:#38A9DB;--on:#08182c;--ok:#5fd6a0;--no:#ff8f85;--shadow:none;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+main,header,nav{max-width:720px;margin:auto;padding:12px 16px}
+header{display:flex;justify-content:space-between;align-items:center}h1{font-size:1.4rem;margin:0}h2{font-size:1.15rem}h1,h2,h3,b{font-weight:700}
+nav{display:flex;gap:8px;border-bottom:2px solid var(--line)}
+button,input,select,.btn{font:inherit;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px}
+button,.btn{cursor:pointer;text-decoration:none;display:inline-block}.pri{background:var(--main);color:var(--on);border-color:var(--main);font-weight:500}
+:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{aspect-ratio:1/.9;text-align:right;border:2px solid var(--main);border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;padding:12px}
+.tile strong{font-size:2.6rem;color:var(--main);direction:ltr;text-align:center}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
+label{display:block;margin:10px 0}label input,label select{width:100%}
+.opt{display:flex;gap:10px;padding:8px 0}.opt input{width:20px}
+iframe{width:100%;aspect-ratio:16/11;border:1px solid var(--line);border-radius:8px}
+.ok{color:var(--ok)}.no{color:var(--no)}.mut{color:var(--mut);font-size:.9rem}
+.row{display:flex;gap:8px;flex-wrap:wrap}summary{cursor:pointer}.lesson{display:block;width:100%;text-align:right;margin-top:8px}
+.box,.tile{border-radius:16px;box-shadow:var(--shadow)}button,.btn,input,select{border-radius:12px}
+.tile{border:1px solid var(--line);border-top:5px solid #27C6B7}
+button,.btn{transition:transform 160ms cubic-bezier(.23,1,.32,1)}button:active,.btn:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){button,.btn{transition:none}}
+.brand{display:flex;align-items:center;gap:8px}.brand svg{width:40px;height:40px}.brand h1{letter-spacing:2px;line-height:1.2}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;background:var(--card);border-top:1px solid var(--line);border-bottom:0;justify-content:space-around;padding:6px 6px calc(6px + env(safe-area-inset-bottom));gap:4px}
+nav button{flex:1;border:0;padding:8px 2px;font-size:.85rem}nav button[aria-current]{background:var(--main);color:var(--on)}
+body{padding-bottom:80px}input[type=search]{width:100%;margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.stats b{display:block;font-size:1.5rem}
+@media(min-width:700px){nav{position:static;border:0;background:none}body{padding-bottom:0}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#142B4A"/><path d="M15 49V17l30 30V27" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="14" r="6" fill="#27C6B7"/></svg><div><h1>NEON</h1><span class="mut">اكتشف، تفاعل، أتقن.</span></div></div><div class="row"><button id="theme" aria-label="تبديل الوضع الفاتح والداكن">◐</button></div></header>
+<div style="max-width:720px;margin:auto;padding:0 16px" class="mut" id="who"></div>
+<nav><button data-go="home">الرئيسية</button><button data-go="lessons">الدروس</button><button data-go="tests">الاختبارات</button><button data-go="search">البحث</button><button data-go="settings">حسابي</button><button data-go="admin" id="adminNav" hidden>التحكم</button></nav>
+<main id="app" aria-live="polite"></main>
+<script>
+const URL_ = "https://xvrxyuyeqboxlfpxfuvx.supabase.co";
+const KEY = "sb_publishable_SCGoueLu--eHC8KNbNJwEw_4KgvxYPp"; // مفتاح عام، الحماية في قاعدة البيانات
+const app = document.getElementById("app");
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let session = null, me = null, view = 0;
+try { session = JSON.parse(localStorage.getItem("session")); } catch(e) {}
+function keep(s){ session = s; try { s ? localStorage.setItem("session", JSON.stringify(s)) : localStorage.removeItem("session"); } catch(e) {} }
+
+async function http(path, {method="GET", body, auth=true} = {}){
+  const headers = {apikey:KEY, "Content-Type":"application/json", Prefer:"return=representation"};
+  if (auth && session) headers.Authorization = "Bearer " + session.access_token;
+  const r = await fetch(URL_ + path, {method, headers, body: body && JSON.stringify(body)});
+  const t = await r.text(), j = t ? JSON.parse(t) : null;
+  if (!r.ok) { const e = new Error((j && (j.msg || j.message || j.error_description)) || "خطأ " + r.status); e.status = r.status; throw e; }
+  return j;
+}
+async function refresh(){
+  if (!session || session.expires_at*1000 > Date.now()+60000) return;
+  try { keep(await http("/auth/v1/token?grant_type=refresh_token", {method:"POST", auth:false, body:{refresh_token:session.refresh_token}})); }
+  catch(e) { if (e.status === 400 || e.status === 401) keep(null); else throw e; }
+}
+async function db(path, opt){ await refresh(); return http("/rest/v1/" + path, opt); }
+const rpc = (fn, body={}) => db("rpc/"+fn, {method:"POST", body});
+async function change(path, opt){ const r = await db(path, opt); if (!r.length) throw new Error("لا تملك صلاحية هذا الإجراء"); return r; }
+
+async function loadMe(){
+  me = null; await refresh();
+  if (session) me = (await db("profiles?select=*&id=eq." + session.user.id))[0] || null;
+  $("who").textContent = me ? me.full_name + (me.status==="pending" ? " (بانتظار موافقة المعلم)" : me.status==="blocked" ? " (موقوف)" : "") : "زائر";
+  $("adminNav").hidden = !(me && me.status==="active" && me.role!=="student");
+}
+const can = p => me && me.status==="active" && (me.role==="admin" || (me.role==="assistant" && me.permissions.includes(p)));
+
+async function load(fn){
+  const v = ++view;
+  app.innerHTML = '<p class="mut">جارٍ التحميل…</p>';
+  try { const draw = await fn(); if (v === view) draw(); }
+  catch(e) { if (v === view) app.innerHTML = `<p class="no">تعذر التحميل: ${esc(e.message)}</p>`; }
+}
+function on(sel, fn){ app.querySelectorAll(sel).forEach((el,i)=> el.onclick = ()=>fn(el,i)); }
+// ينفذ إجراءً ويعرض الخطأ للمستخدم
+async function act(btn, fn){ btn.disabled = true; try { await fn(); } catch(e) { alert(e.message); } btn.disabled = false; }
+
+let cache;
+async function curriculum(){
+  const [courses, chapters, lessons, counts] = await Promise.all([db("courses?select=*&order=position"), db("chapters?select=*&order=position"), db("lessons?select=*&order=position"), rpc("quiz_counts")]);
+  const n = {}; counts.forEach(x=> n[x.lesson_id] = x.n);
+  chapters.forEach(ch=>{ ch.lessons = lessons.filter(l=>l.chapter_id===ch.id); ch.lessons.forEach(l=>{ l.count = n[l.id]||0; l.course = ch.course_code; l.chapter = ch.title; }); });
+  return cache = {courses, chapters, all: chapters.flatMap(c=>c.lessons), courseName: c => (courses.find(x=>x.code===c)||{}).title || c};
+}
+const tiles = d => `<div class="tiles">${d.courses.map(c=>`<button class="tile" data-c="${esc(c.code)}"><span class="mut">${esc(c.grade)}</span><strong>${esc(c.code)}</strong><b>${esc(c.title)}</b></button>`).join("")}</div>`;
+const bindTiles = () => on(".tile", el => course(el.dataset.c));
+
+function home(){
+  load(async ()=>{
+    const d = await curriculum();
+    const h = me && me.status==="active" ? await db("test_attempts?select=*&order=id&student_id=eq."+me.id) : [];
+    return ()=>{
+      let last; try { last = d.all.find(l=>l.id === +localStorage.getItem("last")); } catch(e) {}
+      const best = {}; h.forEach(x=> best[x.lesson_id] = Math.max(best[x.lesson_id]||0, x.score));
+      app.innerHTML = `<input type="search" id="q" placeholder="ابحث عن درس أو فصل"><h2>${me ? "أهلًا " + esc(me.full_name) : "أهلًا بك في NEON"}</h2>
+      ${h.length ? `<div class="box"><div class="stats"><div><b>${Object.values(best).reduce((a,b)=>a+b,0)}</b>نقطة</div><div><b>${Object.keys(best).length}</b>دروس مختبرة</div><div><b>${h.length}</b>محاولة</div></div><button id="rep">تقريري</button></div>`:""}
+      ${last ? `<div class="box"><span class="mut">واصل رحلتك</span><p><b>${esc(last.title)}</b></p><button class="pri" id="go">متابعة الدرس</button></div>`:""}
+      <h2>المقررات</h2>${tiles(d)}`;
+      bindTiles(); on("#go", ()=>lesson(last)); on("#rep", report);
+      $("q").onchange = e => search(e.target.value);
+    };
+  });
+}
+function lessons(){ load(async ()=>{ const d = await curriculum(); return ()=>{ app.innerHTML = `<h2>الدروس</h2>${tiles(d)}`; bindTiles(); }; }); }
+function course(code){
+  load(async ()=>{
+    const d = await curriculum();
+    return ()=>{
+      app.innerHTML = `<h2>${esc(d.courseName(code))}</h2>` + d.chapters.filter(c=>c.course_code===code).map((ch,i)=>`<details class="box"><summary><b>الفصل ${i+1}: ${esc(ch.title)}</b></summary>${ch.lessons.map(l=>`<button class="lesson" data-id="${l.id}">${esc(l.title)}</button>`).join("")}</details>`).join("");
+      on(".lesson", el => lesson(d.all.find(l=>l.id === +el.dataset.id)));
+    };
+  });
+}
+function embed(url){
+  let m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?.*v=|shorts\/|embed\/))([\w-]{11})/);
+  if (m) return "https://www.youtube.com/embed/" + m[1];
+  m = url.match(/(?:drive|docs)\.google\.com\/.*?\/d\/([\w-]+)/);
+  if (m) return url.includes("/presentation/") ? `https://docs.google.com/presentation/d/${m[1]}/embed` : `https://drive.google.com/file/d/${m[1]}/preview`;
+  return null;
+}
+const KINDS = ["عرض","فيديو","ورقة عمل","شرح المعلم","منصة عين","مصدر إضافي"];
+function lesson(l){
+  try { localStorage.setItem("last", l.id); } catch(e) {}
+  load(async ()=>{
+    const files = await db("lesson_contents?select=*&order=id&lesson_id=eq."+l.id);
+    return ()=>{
+      app.innerHTML = `<button id="back">رجوع</button><h2>${esc(l.title)}</h2>${l.count?`<button class="pri" id="test">اختبرني (${l.count})</button>`:""}
+      ${KINDS.map(k=>{ const fs = files.filter(f=>f.kind===k); return fs.length ? `<h3>${k}</h3>` + fs.map(f=>{ const src = embed(f.url);
+        return `<div class="box"><b>${esc(f.title)}</b>${src?`<iframe src="${esc(src)}" allowfullscreen title="${esc(f.title)}"></iframe>`:""}<div class="row"><a class="btn" href="${esc(f.url)}" target="_blank" rel="noopener">فتح</a>${can("content")?`<button class="del" data-id="${f.id}">حذف</button>`:""}</div></div>`; }).join("") : ""; }).join("")}
+      ${files.length ? "" : `<p class="mut">${me && me.status==="active" ? "لم تُضف ملفات لهذا الدرس بعد." : "بعض المواد تظهر للطلاب المسجلين بعد موافقة المعلم."}</p>`}
+      ${can("content")?`<div class="box"><h3>إضافة ملف أو رابط</h3><label>النوع<select id="k">${KINDS.map(k=>`<option>${k}</option>`).join("")}</select></label><label>العنوان<input id="t"></label><label>الرابط<input id="u" dir="ltr" placeholder="https://"></label><label>يظهر لـ<select id="v"><option value="students">الطلاب</option><option value="public">الجميع</option>${can("teacher_notes")?'<option value="teacher">المعلم فقط</option>':""}</select></label><button class="pri" id="addF">حفظ الملف</button></div>`:""}
+      ${can("questions")?`<div class="box"><h3>إضافة سؤال</h3><label>السؤال<input id="qb"></label>${["أ","ب","ج","د"].map((x,i)=>`<label class="opt"><input type="radio" name="right" value="${i}" aria-label="الخيار ${x} صحيح"><input class="o" placeholder="الخيار ${x}"></label>`).join("")}<label>تفسير الإجابة<input id="why"></label><p class="mut">حدد الدائرة بجانب الإجابة الصحيحة.</p><button class="pri" id="addQ">حفظ السؤال</button></div>`:""}`;
+      $("back").onclick = ()=>course(l.course);
+      on("#test", ()=>quiz(l));
+      on(".del", b => confirm("حذف هذا الملف؟") && act(b, async ()=>{ await change("lesson_contents?id=eq."+b.dataset.id, {method:"DELETE"}); lesson(l); }));
+      on("#addF", b => act(b, async ()=>{
+        const title = $("t").value.trim(), url = $("u").value.trim();
+        if (!title || !/^https?:\/\//i.test(url)) throw new Error("اكتب العنوان ورابطًا يبدأ بـ https://");
+        let kind = $("k").value, visibility = kind==="شرح المعلم" && can("teacher_notes") ? "teacher" : $("v").value;
+        await db("lesson_contents", {method:"POST", body:{lesson_id:l.id, kind, title, url, visibility}}); lesson(l);
+      }));
+      on("#addQ", b => act(b, async ()=>{
+        const body = $("qb").value.trim(), opts = [...app.querySelectorAll(".o")].map(x=>x.value.trim()), r = app.querySelector("input[name=right]:checked");
+        if (!body || opts.some(x=>!x) || !r) throw new Error("أكمل السؤال والخيارات الأربعة وحدد الصحيح");
+        await db("questions", {method:"POST", body:{lesson_id:l.id, body, options:opts, correct:+r.value, explanation:$("why").value.trim()}});
+        l.count = Number(l.count)+1; lesson(l);
+      }));
+    };
+  });
+}
+function quiz(l){
+  load(async ()=>{
+    const qs = await rpc("get_quiz", {p_lesson:l.id});
+    return ()=>{
+      app.innerHTML = `<h2>${esc(l.title)}</h2>${me && me.status==="active"?"":'<p class="mut">لن تُرصد نقاطك، فسجّل دخولك بحساب مقبول.</p>'}` + qs.map((q,i)=>`<fieldset class="box"><legend>السؤال ${i+1}</legend><b>${esc(q.body)}</b>${q.options.map((o,j)=>`<label class="opt"><input type="radio" name="q${q.id}" value="${j}">${esc(o)}</label>`).join("")}</fieldset>`).join("") + '<button class="pri" id="send">تسليم الاختبار</button>';
+      on("#send", b => act(b, async ()=>{
+        const answers = {};
+        qs.forEach(q=>{ const x = app.querySelector(`input[name=q${q.id}]:checked`); if (x) answers[q.id] = +x.value; });
+        if (Object.keys(answers).length < qs.length) throw new Error("أجب عن جميع الأسئلة أولًا");
+        const v = view, r = await rpc("submit_quiz", {p_lesson:l.id, p_answers:answers});
+        if (v !== view) return;
+        app.innerHTML = `<h2>درجتك ${r.score} من ${r.total}</h2><p class="mut">${r.saved?"سُجلت نتيجتك.":"لم تُسجل النتيجة."}</p>` + r.report.map((x,i)=>`<div class="box"><b>${i+1}. ${esc(x.q)}</b><br><span class="${x.ok?"ok":"no"}">${x.ok?"✓":"✗"} إجابتك: ${esc(x.mine)}</span>${!x.ok && x.right?`<br>الصحيح: ${esc(x.right)}`:""}${x.why?`<br><span class="mut">${esc(x.why)}</span>`:""}</div>`).join("") + '<button id="back">رجوع للدرس</button>';
+        $("back").onclick = ()=>lesson(l); scrollTo(0,0);
+      }));
+    };
+  });
+}
+function tests(){
+  load(async ()=>{
+    const d = await curriculum(), list = d.all.filter(l=>l.count);
+    return ()=>{
+      app.innerHTML = `<h2>الاختبارات المتاحة</h2>` + (list.map(l=>`<button class="lesson">${esc(l.title)} <span class="mut">${esc(d.courseName(l.course))} · ${l.count} أسئلة</span></button>`).join("") || "<p>لا توجد اختبارات منشورة بعد.</p>");
+      on(".lesson", (_,i)=>quiz(list[i]));
+    };
+  });
+}
+const norm = s => s.replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").trim();
+function search(start){
+  load(async ()=>{
+    const d = await curriculum();
+    return ()=>{
+      app.innerHTML = `<h2>البحث في الدروس</h2><input type="search" id="q" placeholder="اسم الدرس أو الفصل"><div id="res"></div>`;
+      const q = $("q"); q.value = typeof start==="string" ? start : "";
+      q.oninput = ()=>{
+        const t = norm(q.value), hits = d.all.filter(l=>t && norm(l.title+" "+l.chapter).includes(t));
+        $("res").innerHTML = hits.map(l=>`<button class="lesson">${esc(l.title)} <span class="mut">${esc(d.courseName(l.course))}</span></button>`).join("") || `<p class="mut">${t?"لا توجد نتائج.":"اكتب كلمة للبحث."}</p>`;
+        on(".lesson", (_,i)=>lesson(hits[i]));
+      };
+      q.oninput();
+    };
+  });
+}
+function report(){
+  load(async ()=>{
+    const d = await curriculum(), h = await db("test_attempts?select=*&order=id.desc&student_id=eq."+me.id);
+    return ()=>{ app.innerHTML = `<h2>تقريري</h2>` + (h.map(x=>`<div class="box"><b>${esc((d.all.find(l=>l.id===x.lesson_id)||{}).title)}</b><br>${x.score} من ${x.total} <span class="mut">${new Date(x.created_at).toLocaleDateString("ar-SA")}</span></div>`).join("") || "<p>لم تختبر بعد.</p>"); };
+  });
+}
+function admin(){
+  load(async ()=>{
+    await loadMe();
+    const d = await curriculum();
+    const st = can("students") ? await db("profiles?select=*&role=eq.student&order=created_at.desc") : [];
+    const res = can("results") ? await db("test_attempts?select=*,profiles(full_name,section)&order=id.desc&limit=100") : [];
+    const set = (await db("settings?select=*"))[0];
+    return ()=>{
+      const label = {pending:"بانتظار الموافقة", active:"مقبول", blocked:"موقوف"};
+      app.innerHTML = `<h2>لوحة التحكم</h2><p class="mut">لإضافة الملفات والأسئلة افتح الدرس نفسه.</p>
+      ${me.role==="admin"?`<div class="box">${[["registration_open","التسجيل مفتوح"],["require_approval","التسجيل يحتاج موافقتي"],["show_answers","إظهار الإجابات الصحيحة للطلاب"]].map(([k,t])=>`<label class="opt"><input type="checkbox" data-k="${k}" ${set[k]?"checked":""}>${t}</label>`).join("")}</div>`:""}
+      ${can("students")?`<h3>الطلاب (${st.length})</h3>${st.map(s=>`<div class="box"><b>${esc(s.full_name)}</b> <span class="mut">${esc(s.grade)} ${esc(s.section)} · ${label[s.status]}</span><br><span class="mut">${esc(s.email)}</span><div class="row">${s.status!=="active"?`<button class="st pri" data-id="${s.id}" data-s="active">قبول</button>`:`<button class="st" data-id="${s.id}" data-s="blocked">إيقاف</button>`}</div></div>`).join("")}`:""}
+      ${can("results")?`<h3>آخر النتائج</h3>${res.map(x=>`<div class="box"><b>${esc(x.profiles.full_name)}</b> ${x.score} من ${x.total}<br><span class="mut">${esc((d.all.find(l=>l.id===x.lesson_id)||{}).title)}</span></div>`).join("") || "<p>لا توجد نتائج بعد.</p>"}`:""}`;
+      on(".st", b => act(b, async ()=>{ await rpc("set_student_status", {p_id:b.dataset.id, p_status:b.dataset.s}); admin(); }));
+      app.querySelectorAll("[data-k]").forEach(c=> c.onchange = ()=> act(c, async ()=>{ await change("settings?id=eq.1", {method:"PATCH", body:{[c.dataset.k]:c.checked}}); }));
+    };
+  });
+}
+function settings(){
+  view++;
+  if (session) {
+    app.innerHTML = `<div class="box"><h2>${esc(me?.full_name)}</h2><p class="mut">${esc(session.user.email)}</p><label>كلمة مرور جديدة<input type="password" id="np" autocomplete="new-password"></label><div class="row"><button id="cp">تغيير كلمة المرور</button>${me?.status==="active"?'<button id="rep">تقريري</button>':""}<button id="out">تسجيل الخروج</button></div></div>`;
+    on("#cp", b => act(b, async ()=>{ if ($("np").value.length<8) throw new Error("8 خانات على الأقل"); await refresh(); await http("/auth/v1/user", {method:"PUT", body:{password:$("np").value}}); alert("تم تغيير كلمة المرور"); }));
+    on("#rep", report);
+    on("#out", async ()=>{ try { await http("/auth/v1/logout", {method:"POST"}); } catch(e) {} keep(null); try { localStorage.removeItem("last"); } catch(e) {} await loadMe(); settings(); });
+    return;
+  }
+  app.innerHTML = `<div class="box"><h2>تسجيل الدخول</h2><label>البريد الإلكتروني<input id="em" type="email" dir="ltr" autocomplete="email"></label><label>كلمة المرور<input id="pw" type="password" autocomplete="current-password"></label><div class="row"><button class="pri" id="in">دخول</button><button id="guest">دخول زائر</button></div></div>
+  <details class="box"><summary><b>حساب جديد</b></summary><label>الاسم الثلاثي<input id="n"></label><label>الصف<select id="g"><option>أول ثانوي</option><option>ثاني ثانوي</option><option>ثالث ثانوي</option></select></label><label>الفصل<input id="sec"></label><p class="mut">اكتب البريد وكلمة المرور (8 خانات على الأقل) في الأعلى، ثم اضغط:</p><button class="pri" id="up">إنشاء الحساب</button></details>`;
+  const enter = async s => { keep(s); await loadMe(); go("home"); };
+  const creds = () => { const email = $("em").value.trim(), password = $("pw").value; if (!email || password.length<8) throw new Error("اكتب البريد وكلمة مرور من 8 خانات على الأقل"); return {email, password}; };
+  on("#guest", ()=>go("home"));
+  on("#in", b => act(b, async ()=> enter(await http("/auth/v1/token?grant_type=password", {method:"POST", auth:false, body:creds()}))));
+  on("#up", b => act(b, async ()=>{
+    if ($("n").value.trim().split(/\s+/).length<2 || !$("sec").value.trim()) throw new Error("اكتب اسمك كاملًا والفصل");
+    const r = await http("/auth/v1/signup", {method:"POST", auth:false, body:{...creds(), data:{full_name:$("n").value.trim(), grade:$("g").value, section:$("sec").value.trim()}}});
+    if (!r.access_token) throw new Error("أُنشئ الحساب ويحتاج تأكيد البريد. راجع معلمك.");
+    await enter(r);
+  }));
+}
+const pages = {home, lessons, tests, search, settings, admin};
+function go(k){ document.querySelectorAll("nav button").forEach(b=> b.dataset.go===k ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current")); pages[k](); }
+document.querySelectorAll("nav button").forEach(b=> b.onclick = ()=>go(b.dataset.go));
+const root = document.documentElement;
+try { const t = localStorage.getItem("theme"); if (t) root.dataset.theme = t; } catch(e) {}
+$("theme").onclick = ()=>{ const dark = root.dataset.theme ? root.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; root.dataset.theme = dark?"light":"dark"; try { localStorage.setItem("theme", root.dataset.theme); } catch(e) {} };
+(async ()=>{ try { await loadMe(); } catch(e) {} go(session ? "home" : "settings"); })();
+</script>
+</body>
+</html>
